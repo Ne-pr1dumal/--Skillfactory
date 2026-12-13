@@ -1,0 +1,8 @@
+ultralytics==8.3.228
+torch==2.8.0
+torchvision==0.23.0
+requests>=2.32,<3
+pillow>=10,<12
+matplotlib>=3.8,<3.11
+ipykernel>=6.29,<7
+notebook>=7,<8
